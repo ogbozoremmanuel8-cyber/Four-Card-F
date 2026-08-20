@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Four Card Feature Section</title>
+</head>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#fafafa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:1100px;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.header h2{
+    font-size:34px;
+    font-weight:200;
+    color:#666
+}
+
+.header h1{
+    font-size:36px;
+    font-weight:600;
+    color:#444;
+}
+
+.header p{
+    max-width:520px;
+    margin:20px auto;
+    color:#777;
+    line-height:1.6;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.middle{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 10px 20px rgba(0,0,0,.1);
+    height:250px;
+    position:relative;
+}
+
+.card h3{
+    color:#444;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#777;
+    font-size:15px;
+    line-height:1.6;
+}
+
+.card img{
+    width:60px;
+    position:absolute;
+    bottom:25px;
+    right:25px;
+}
+
+.supervisor{
+    border-top:5px solid #44d3d2;
+}
+
+.team{
+    border-top:5px solid #ea5454;
+}
+
+.karma{
+    border-top:5px solid #fcae4a;
+}
+
+.calculator{
+    border-top:5px solid #549ef2;
+}
+
+</style>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h2>Reliable, efficient delivery</h2>
+        <h1>Powered by Technology</h1>
+        <p>
+            Our Artificial Intelligence powered tools use millions of project
+            data points to ensure that your project is successful
+        </p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card supervisor">
+            <h3>Supervisor</h3>
+            <p>Monitors activity to identify project roadblocks</p>
+            <img src="img/icon-supervisor.svg">
+        </div>
+
+        <div class="middle">
+
+            <div class="card team">
+                <h3>Team Builder</h3>
+                <p>Scans our talent network to create the optimal team for your project</p>
+                <img src="img/icon-team-builder.svg">
+            </div>
+
+            <div class="card karma">
+                <h3>Karma</h3>
+                <p>Regularly evaluates our talent to ensure quality</p>
+                <img src="img/icon-karma.svg">
+            </div>
+
+        </div>
+
+        <div class="card calculator">
+            <h3>Calculator</h3>
+            <p>Uses data from past projects to provide better delivery estimates</p>
+            <img src="img/icon-calculator.svg">
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
